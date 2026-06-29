@@ -1,0 +1,48 @@
+{
+    "name": "rootlocal/yii2-fsm",
+    "description": "Finite State Machine",
+    "type": "yii2-extension",
+    "keywords": [
+        "yii2",
+        "extension",
+        "fsm"
+    ],
+    "license": "BSD-3-Clause",
+    "authors": [
+        {
+            "name": "Alexander Zakharov",
+            "email": "info@rootlocal.ru",
+            "homepage": "https://github.com/rootlocal/yii2-fsm"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/rootlocal/yii2-fsm/issues?state=open",
+        "source": "https://github.com/rootlocal/yii2-fsm"
+    },
+    "require": {
+        "php": ">=8.0",
+        "yiisoft/yii2": "~2.0.54"
+    },
+    "require-dev": {
+    },
+    "config": {
+        "allow-plugins": {
+            "yiisoft/yii2-composer": true
+        },
+        "process-timeout": 1800,
+        "fxp-asset": {
+            "enabled": false
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "fsm\\": "src/"
+        }
+    },
+    "repositories": [
+        {
+            "type": "composer",
+            "url": "https://asset-packagist.org"
+        }
+    ]
+}
